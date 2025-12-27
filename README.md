@@ -33,35 +33,7 @@ A full-stack web application for managing shared apartment expenses among roomma
 
  
 
-##project Structure
-.
-├── backend/
-│   ├── src/
-│   │   ├── main/
-│   │   │   ├── java/com/sharingiscaring/
-│   │   │   │   ├── controller/     # REST controllers
-│   │   │   │   ├── service/        # Business logic
-│   │   │   │   ├── repository/     # Data access layer
-│   │   │   │   ├── model/          # Entity models
-│   │   │   │   ├── dto/            # Data transfer objects
-│   │   │   │   ├── security/       # JWT & security
-│   │   │   │   ├── exception/      # Exception handling
-│   │   │   │   └── config/          # Configuration
-│   │   │   └── resources/
-│   │   │       └── application.properties
-│   │   └── pom.xml
-│
-└── frontend/
-    ├── src/
-    │   ├── api/          # API utilities
-    │   ├── components/  # Reusable components
-    │   ├── pages/       # Page components
-    │   ├── context/     # React context
-    │   ├── utils/       # Utility functions
-    │   └── App.js
-    ├── package.json
-    └── tailwind.config.js
-```
+ 
 
 ## 🔐 API Endpoints
 
