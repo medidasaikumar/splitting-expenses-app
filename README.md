@@ -31,70 +31,9 @@ A full-stack web application for managing shared apartment expenses among roomma
 - Tailwind CSS
 - Recharts
 
-## 📋 Prerequisites
+ 
 
-- Java 17 or higher
-- Maven 3.6+
-- Node.js 16+ and npm
-- MySQL 8.0+ (or PostgreSQL)
-
-## 🔧 Setup Instructions
-
-### Backend Setup
-
-1. **Navigate to backend directory:**
-   ```bash
-   cd backend
-   ```
-
-2. **Configure Database:**
-   - Create a MySQL database named `sharing_is_caring`
-   - Update `src/main/resources/application.properties` with your database credentials:
-     ```properties
-     spring.datasource.username=your_username
-     spring.datasource.password=your_password
-     ```
-
-3. **Build and Run:**
-   ```bash
-   mvn clean install
-   cmdmvn spring-boot:run
-   ```
-
-   The backend will start on `http://localhost:8080`
-
-4. **Access Swagger Documentation:**
-   - Open `http://localhost:8080/swagger-ui.html` in your browser
-
-### Frontend Setup
-
-1. **Navigate to frontend directory:**
-   ```bash
-   cd frontend
-   ```
-
-2. **Install Dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Configure API URL (Optional):**
-   - Create a `.env` file in the frontend directory:
-     ```
-   REACT_APP_API_URL=http://localhost:8080/api
-   ```
-   - If not set, it defaults to `http://localhost:8080/api`
-
-4. **Start Development Server:**
-   ```bash
-   npm start
-   ```
-
-   The frontend will start on `http://localhost:3000`
-
-## 📁 Project Structure
-
-```
+##project Structure
 .
 ├── backend/
 │   ├── src/
