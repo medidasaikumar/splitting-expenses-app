@@ -94,24 +94,5 @@ A full-stack web application for managing shared apartment expenses among roomma
 - JWT secret should be changed in production
 - Database schema is auto-created on first run
 
-## 🐛 Troubleshooting
-
-### Backend Issues
-- Ensure MySQL is running and accessible
-- Check database credentials in `application.properties`
-- Verify Java 17 is installed: `java -version`
-
-### Frontend Issues
-- Clear npm cache: `npm cache clean --force`
-- Delete `node_modules` and reinstall: `rm -rf node_modules && npm install`
-- Check browser console for errors
-
-## 📄 License
-
-This project is open source and available for educational purposes.
-
-## 👥 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
 
 "# splitting-expenses-app" 
